@@ -497,14 +497,24 @@ dd {
   font-size: 1rem;
   overflow-wrap: anywhere;
 }
-.leadership img {
+.portrait {
+  overflow: hidden;
   width: min(100%, 280px);
   aspect-ratio: 1;
-  object-fit: cover;
-  object-position: center 22%;
   display: block;
   margin-bottom: 18px;
-  background: #929292;
+  background: #484a50;
+}
+.portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+.portrait.sampriti img {
+  transform: scale(1.17);
+  transform-origin: center bottom;
 }
 .leadership strong {
   display: block;
@@ -598,7 +608,7 @@ footer a:hover,
     grid-auto-flow: row;
     gap: 24px;
   }
-  .leadership img {
+  .portrait {
     width: min(70%, 240px);
   }
   .leadership:nth-child(2) {
