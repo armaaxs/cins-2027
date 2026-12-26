@@ -1,0 +1,72 @@
+{
+  "Intelligent Systems": [
+    "Big Data and analytics",
+    "Recommender Systems",
+    "Speech Processing",
+    "Natural Language Processing",
+    "Machine Learning Models and Framework",
+    "Artificial intelligence",
+    "statistics and data science",
+    "Deep Learning and Applications",
+    "Reinforcement Learning",
+    "Bioinformatics",
+    "Machine Vision",
+    "Computational Biology",
+    "Speech Recognition",
+    "Robotics"
+  ],
+  "Internet of Things": [
+    "Smart Cities and Systems",
+    "Space-Air-Ground-Ocean Integrated Networks and Applications",
+    "Intrusion Detection for the Internet of Things",
+    "IoT for Renewable energy integration in Power Grids",
+    "Industrial Internet of Things: Architectures, Challenges and Methodologies",
+    "Aerial Computing for the Internet-of-Things (IoT)",
+    "AI and Blockchain powered IoT sustainable computing",
+    "Secure Data Analytics for Emerging Internet of Things",
+    "Internet of Things for Smart Health, Agriculture, Construction and Manufacturing",
+    "Intelligent Blockchain for Internet of Things",
+    "Industrial IoT (IIoT) I4.0, I5.0",
+    "M2M Communication"
+  ],
+  "Computing": [
+    "Cloud computing",
+    "Quantum computing",
+    "Hardware for efficient computing",
+    "High Performance Computing",
+    "System integration",
+    "Embedded Computing",
+    "Energy/Power Aware HPC Architectures and Green Computing",
+    "Embedded & Domain Specific Architectures",
+    "Compiler Techniques",
+    "Compilers for Accelerators",
+    "AI Hardware"
+  ],
+  "Security and Privacy": [
+    "Anomaly Detection in Cyber-Physical Systems",
+    "Security and Privacy in Smart Cyber-physical Systems",
+    "Reliability aspects",
+    "Mechanisms for authentication",
+    "Secure communication",
+    "Encryption algorithms",
+    "Sensor secure management",
+    "Data integrity and Trustworthiness issues",
+    "IoT Security",
+    "Cyber security and policies",
+    "Application layer security",
+    "End-to-end security and mobility",
+    "Wireless network security and privacy",
+    "Embedded security",
+    "Device security"
+  ],
+  "Emerging Technologies": [
+    "Augmented reality and its applications",
+    "Virtual reality and its applications",
+    "Digital Transformation",
+    "Wearable Devices",
+    "Software Defined Networks",
+    "5G/ 6G Networking technologies",
+    "Networks for future generations.",
+    "All other areas related to computing, intelligence techniques, and networks."
+  ]
+}

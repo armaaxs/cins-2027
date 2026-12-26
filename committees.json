@@ -1,0 +1,372 @@
+{
+  "International Advisory Committee": [
+    [
+      "Prof. Siddhartha Bhattacharyya",
+      "Florida Institute of Technology, USA"
+    ],
+    [
+      "Dr. Neeli Prasad",
+      "TrustedMobi “VehicleAvatar Inc.”, USA"
+    ],
+    [
+      "Dr. Sridhar Adepu",
+      "Swansea University, United Kingdom"
+    ],
+    [
+      "Dr. Antonis Michalis",
+      "Tampere University, Finland"
+    ],
+    [
+      "Prof. Amir Leshem",
+      "Bar Ilan Univesity, Israel"
+    ],
+    [
+      "Prof. Ramjee Prasad",
+      "Professor, President, CGC Denmark"
+    ],
+    [
+      "Dr. Albena Mihovska",
+      "TrustedMobi “VehicleAvatar Inc.”, USA"
+    ],
+    [
+      "Prof. Monowar Bhuyan",
+      "Umeå University, Sweden."
+    ],
+    [
+      "Prof. Dilip K. Prasad",
+      "The Arctic University of Norway"
+    ],
+    [
+      "Prof. Balasubramanian R",
+      "IIT-Roorkee, India"
+    ],
+    [
+      "Prof. Balaji Srinivasan",
+      "IIT-Madras, India"
+    ],
+    [
+      "Dr. Rahul CS",
+      "IIT, Goa, India"
+    ],
+    [
+      "Dr. Ramalingaswamy Cheruku",
+      "NIT Warangal, India"
+    ],
+    [
+      "Dr. Diwakar Tripathi",
+      "NIT Jamshedpur, India"
+    ],
+    [
+      "Dr. Surendiran B",
+      "NIT Trichy, India"
+    ],
+    [
+      "Mr. Murali Sundaram",
+      "Gen AI Consultant, IIT-Madras, India"
+    ],
+    [
+      "Prof. R. Rama",
+      "IIT-Madras, India"
+    ],
+    [
+      "Dr. Shital Patil",
+      "Artificial Intelligence Specialist, Bosch Global Software Technologies, Dubai."
+    ],
+    [
+      "Dr. Chirag Modi",
+      "NIT Goa, India"
+    ],
+    [
+      "Dr. Vinay Sachidananda",
+      "Nanyang Technological University, Singapore"
+    ],
+    [
+      "Prof. P. Muthuchidambaranathan",
+      "NITT, India"
+    ],
+    [
+      "Prof. Nick Pears",
+      "Department of Computer Science, University of York, UK"
+    ],
+    [
+      "Dr. Sohini Roychowdhury",
+      "Global Head of AI, Accenture, San Francisco, USA"
+    ],
+    [
+      "Dr. Bakaev Maxim Alexandrovich",
+      "Novosibirsk State Technical University, Russia."
+    ],
+    [
+      "Prof. N. Ramasubramanian",
+      "NIT-Trichy, India"
+    ],
+    [
+      "Dr. Dnyaeshwar Mantri",
+      "University of Pune, India"
+    ],
+    [
+      "Prof. Prabhat Kumar Upadhyay",
+      "IIT-Indore, India"
+    ],
+    [
+      "Dr. Rasmus H Nielsen",
+      "Movimento, USA"
+    ],
+    [
+      "Dr. Praveen Kumar Yadav",
+      "Research and Development Panasonic, Singapore"
+    ],
+    [
+      "Dr. Jeny Rajan",
+      "NITK, Surathkal, India"
+    ],
+    [
+      "Ms. Aayushi Jangid",
+      "Boston Consulting Group, San Franscisco, USA"
+    ]
+  ],
+  "Technical Program Committee": [
+    [
+      "Prof. Monther Aldwairi",
+      "Zayed University, UAE"
+    ],
+    [
+      "Prof. Snehanshu Saha",
+      "BITS Pilani, Goa Campus, India"
+    ],
+    [
+      "Prof. Balasubramanian Raman",
+      "IIT Roorkee, India"
+    ],
+    [
+      "Prof. Chitaranjan Hota",
+      "BITS Pilani, Hyderabad Campus, India"
+    ],
+    [
+      "Prof. Pradeep Kumar Arya",
+      "Bennett university, India"
+    ],
+    [
+      "Prof. Imran Zualkernan",
+      "American University of Sharjah,UAE"
+    ],
+    [
+      "Prof. Saad Harous",
+      "University of Sharjah, UAE"
+    ],
+    [
+      "Dr. Siddhaling Urolagin",
+      "Middlesex University, UAE"
+    ],
+    [
+      "Dr. Mohd Nazir",
+      "Zayed University, UAE"
+    ],
+    [
+      "Dr. Rahul Mishra",
+      "IIT Patna, India"
+    ],
+    [
+      "Dr. Anshul Sharma",
+      "NIT Patna, India"
+    ],
+    [
+      "Dr. Prateek Rathore",
+      "LNMIIT Jaipur, India"
+    ],
+    [
+      "Dr. Federico Coro",
+      "University of Padua, Italy"
+    ],
+    [
+      "Prof. Shadi Atalla",
+      "University of Dubai, UAE"
+    ],
+    [
+      "Prof. Amjad Gawanmeh",
+      "University of Dubai, UAE"
+    ],
+    [
+      "Prof. Alavi Kunhu",
+      "University of Dubai, UAE"
+    ],
+    [
+      "Prof. Vijaykumar B",
+      "BITS Pilani, Dubai Campus, UAE"
+    ],
+    [
+      "Prof. Sujala D Shetty",
+      "BITS Pilani, Dubai Campus, UAE"
+    ],
+    [
+      "Dr. Pranav M. Pawar",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Raja Muthalagu",
+      "BITS Pilani, Dubai Campus, UAE"
+    ],
+    [
+      "Dr. Angel A Jothi",
+      "BITS Pilani, Dubai Campus, UAE"
+    ],
+    [
+      "Dr. Tamizharasan Periyasamy",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Elakkiya R",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Ashish Gupta",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Mithun Mukhrjee",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Tojo Mathew",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Kajal Kansal",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Shivang Agarwal",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Satya Jaswanth Badri",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Vivek Bhasi",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Sachit MIshra",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Ashish Kumar Dwivedi",
+      "LNMIIT, Jaipur"
+    ],
+    [
+      "Dr. Alberto Marchisio",
+      "NYU Abu Dhabi, UAE"
+    ],
+    [
+      "Prof. Subramaniyaswamy",
+      "India"
+    ],
+    [
+      "Dr. R K Mishra",
+      "De Montfort University, Kazakhstan"
+    ],
+    [
+      "Prof. Roberto Pereira",
+      "Federal University of Paraná, Brazil."
+    ],
+    [
+      "Dr. Jyotika Singh",
+      "Principal Applied Scientist, Oracle, USA"
+    ],
+    [
+      "Dr. Bakaev Maxim Alexandrovich",
+      "NSTU, Russia"
+    ],
+    [
+      "Prof. Michele Fiorentino",
+      "Politecnico Di Bari, Bari, Italy"
+    ]
+  ],
+  "Local Organizing Committee": [
+    [
+      "Dr. B. Vijayakumar",
+      "BITS Pilani, Dubai Campus, UAE"
+    ],
+    [
+      "Dr. Sujala D Shetty",
+      "BITS Pilani, Dubai Campus, UAE"
+    ],
+    [
+      "Dr. Raja Muthalagu",
+      "BITS Pilani, Dubai Campus, UAE"
+    ],
+    [
+      "Dr. Angel A Jothi",
+      "BITS Pilani, Dubai Campus, UAE"
+    ],
+    [
+      "Dr. Tamizharasan Periyasamy",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Pranav M. Pawar",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Elakkiya R",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Ashish Gupta",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Mithun Mukhrjee",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Tojo Mathew",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Kajal Kansal",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Shivang Agarwal",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Satya Jaswanth Badri",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Vivek Bhasi",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Dr. Sachit Mishra",
+      "BITS Pilani, Dubai, UAE"
+    ],
+    [
+      "Mr. Kashyap Shah",
+      "BITS Pilani, Dubai Campus, UAE"
+    ],
+    [
+      "Ms. Sheeba Uruj",
+      "BITS Pilani, Dubai Campus, UAE"
+    ],
+    [
+      "Ms. Umarani S",
+      "BITS Pilani, Dubai Campus, UAE"
+    ],
+    [
+      "Ms. Veena Srinivas",
+      "BITS Pilani, Dubai Campus, UAE"
+    ],
+    [
+      "Ms. Blessy Chacko",
+      "BITS Pilani, Dubai Campus, UAE"
+    ],
+    [
+      "Mr. Subhasis Patra",
+      "BITS Pilani, Dubai Campus, UAE"
+    ]
+  ]
+}
