@@ -98,7 +98,7 @@ def page(route, title, intro, action, content, *, target='#content', extra='', t
 <div class="wrap">{brand}<span>{conference_dates}<br>BITS Pilani, Dubai Campus<br>{inbox}</span>
 <a href="/schedule/">Tentative schedule</a><a href="/contact/">Contact</a><a href="#main">Back to top</a></div></footer>
 </body></html>"""
-    path.write_text(html.replace('<a ', '<a target="_blank" rel="noopener noreferrer" '))
+    path.write_text(html.replace('href="https://', 'target="_blank" rel="noopener noreferrer" href="https://'))
 
 
 page('404', '404', 'The link may have changed, or this page may have moved.',
@@ -183,7 +183,7 @@ def section_id(title):
 
 
 def portrait(person, image, detail):
-    return f'<li><img loading="lazy" src="/assets/{image}.webp" alt=""><strong>{person}</strong>{detail}</li>'
+    return f'<li><div class="portrait {image}"><img loading="lazy" src="/assets/{image}.webp" alt=""></div><strong>{person}</strong>{detail}</li>'
 
 
 leaders = {
