@@ -476,13 +476,10 @@ dd {
 }
 .leadership:nth-child(n + 3) {
   border-top: 1px solid var(--rule);
-}
-.leadership:nth-child(3),
-.leadership:last-child {
-  grid-column: 1/-1;
+  grid-column: 1 / -1;
 }
 .leadership h2 {
-  font-size: clamp(1.8rem, 3vw, 3.2rem);
+  font-size: clamp(1.875rem, 3.6vw, 3.5rem);
 }
 .leadership ul {
   list-style: none;
@@ -512,6 +509,15 @@ dd {
   object-fit: cover;
   object-position: center 22%;
 }
+.portrait:is(.het-coord, .avyukt-coord) img {
+  transform-origin: center top;
+}
+.portrait.het-coord img {
+  transform: translateY(-3.2%) scale(1.58);
+}
+.portrait.avyukt-coord img {
+  transform: scale(1.16);
+}
 .portrait.sampriti img {
   transform: scale(1.17);
   transform-origin: center bottom;
@@ -521,9 +527,10 @@ dd {
   font-size: 1.25rem;
   margin-bottom: 4px;
 }
-.leadership:last-child li {
-  font-weight: 550;
-  font-size: 1.35rem;
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
 }
 .leadership a {
   font-size: clamp(0.875rem, 1.12vw, 1.05rem);
@@ -601,6 +608,25 @@ footer a:hover,
   }
   .leadership {
     padding: 32px 0;
+    text-align: center;
+  }
+  .leadership h2 {
+    font-size: clamp(1.7rem, 8.4vw, 2.5rem);
+  }
+  .roster h2,
+  .roster summary {
+    text-align: center;
+  }
+  .roster summary {
+    justify-content: center;
+    padding-inline: 52px;
+  }
+  .roster summary::after {
+    position: absolute;
+    right: 10px;
+  }
+  .profile-links {
+    justify-content: center;
   }
   .leadership ul,
   .leadership:nth-child(3) ul {
@@ -610,12 +636,10 @@ footer a:hover,
   }
   .portrait {
     width: min(70%, 240px);
+    margin-inline: auto;
   }
   .leadership:nth-child(2) {
     border-top: 1px solid var(--rule);
-  }
-  .leadership:last-child ul {
-    gap: 8px;
   }
   .fees table {
     font-size: 0.875rem;
