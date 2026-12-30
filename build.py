@@ -8,6 +8,11 @@ out = root / 'dist'
 committees = json.loads((root / 'committees.json').read_text())
 cmt_url = 'https://cmt3.research.microsoft.com/CINS2027'
 cmt_link = f'<a class="btn" href="{cmt_url}">Sign in to Microsoft CMT</a>'
+cmt_acknowledgement = (
+    'The Microsoft CMT service was used for managing the peer-reviewing process for this conference. '
+    'This service was provided for free by Microsoft and they bore all expenses, including costs '
+    'for Azure cloud services as well as for software development and support.'
+)
 tracks = json.loads((root / 'tracks.json').read_text())
 name = 'International Conference on Computational Intelligence and Network Systems'
 editions = {
@@ -105,9 +110,14 @@ page('404', '404', 'The link may have changed, or this page may have moved.',
      'Back to CINS 2027', '', target='/', label='CINS 2027 · Page not found',
      extra='<a class="outline" href="/contact/">Contact the organisers</a>', theme='paper error-page')
 
-dates = rows({'Conference':conference_dates, 'Paper submission':'To be announced',
-              'Acceptance notification':'To be announced', 'Camera-ready paper':'To be announced', 'Early registration':'To be announced',
-              'Registration deadline':'To be announced'})
+deadlines = {
+    'Paper submission': '31 July 2027',
+    'Acceptance notification': '30 August 2027',
+    'Camera-ready paper': '7 September 2027',
+    'Early bird registration': '15 September 2027',
+    'Registration deadline': '30 September 2027',
+}
+dates = rows({'Conference': conference_dates, **deadlines})
 page('', 'CINS 2027',
      '5th International Conference on<br>Computational Intelligence<br>and Network Systems',
      'Important dates', f"""
@@ -148,8 +158,9 @@ page('callforpaper', 'Call for Papers',
 <section id="tracks" class="wrap tracks"><h2>Conference tracks</h2>
 {''.join(panels)}</section>
 <section id="submission" class="band"><div class="wrap split"><h2>Paper submission</h2>
-<div><p>Choose the track that best fits your paper. CINS 2027 will use Microsoft CMT. Submission dates are pending.</p>
-{cmt_link}<p>
+<div><p>Choose the track that best fits your paper. CINS 2027 will use Microsoft CMT. Submit by <strong>{deadlines['Paper submission']}</strong>.</p>
+{cmt_link}
+<p>{cmt_acknowledgement}</p><p>
 <a href="/submission-guidelines/">Submission guidelines and templates</a></p></div></div></section>""",
      theme='paper', target='#tracks', extra='<a class="outline" href="/submission-guidelines/">Submission guidelines</a>')
 
@@ -157,11 +168,13 @@ page('submission-guidelines', 'Submission',
      'CINS 2027 will use Microsoft CMT for paper submissions. The opening date is pending.',
      'View guidelines', f"""
 <section class="wrap split" id="cmt"><h2>Paper submission</h2><div>
+<p>Paper submission deadline: <strong>{deadlines['Paper submission']}</strong>.</p>
 <p>Sign in with your Microsoft CMT account. When submissions open, select CINS 2027 and check the conference name and year before uploading your paper.</p>
-{cmt_link}</div></section>
+{cmt_link}
+<p>{cmt_acknowledgement}</p></div></section>
 <section class="wrap split"><h2>Manuscript preparation</h2><div>
 <p class="lead">Submit original research that has not been published or submitted for review elsewhere.</p>
-<p>Use the conference template to organise your paper, figures and references. The 2027 page limit, file requirements and submission deadline are pending confirmation.</p>
+<p>Use the conference template to organise your paper, figures and references. The 2027 page limit and file requirements are pending confirmation.</p>
 <a class="btn" href="https://www.ieee.org/conferences/publishing/templates.html">IEEE manuscript templates</a></div></section>
 <section class="band"><div class="wrap split"><h2>Publication ethics</h2><div>
 <p>Authors share responsibility for the originality of the manuscript and for crediting prior work.</p>
@@ -182,8 +195,16 @@ def section_id(title):
     return title.lower().replace(' ', '-')
 
 
-def portrait(person, image, detail):
-    return f'<li><div class="portrait {image}"><img loading="lazy" src="/assets/{image}.webp" alt=""></div><strong>{person}</strong>{detail}</li>'
+def portrait(person, image, detail=''):
+    return (f'<li><div class="portrait {image}">'
+            f'<img loading="lazy" src="/assets/{image}.webp" alt=""></div>'
+            f'<strong>{person}</strong>{detail}</li>')
+
+
+
+def profile_links(linkedin, github):
+    return (f'<div class="profile-links"><a href="{linkedin}">LinkedIn</a>'
+            f'<a href="{github}">GitHub</a></div>')
 
 
 leaders = {
@@ -193,9 +214,16 @@ leaders = {
         portrait('Prof. Pranav M. Pawar', 'pawar', 'Head of Computer Science, BITS Pilani, Dubai Campus'),
     ],
     'Conference Chairs': [portrait(person, image, mail(local)) for person, image, local in chairs],
-    'Conference Co-Chair': ['<li>To be announced</li>'],
+    'Conference Co-Chair': [portrait('Prof. Shadi Atalla', 'atalla', 'University of Dubai, UAE. IEEE Senior Member')],
+    'Technical Coordination Team': [
+        portrait('Armaan Mhate', 'armaan-coord',
+                 profile_links('https://linkedin.com/in/armaaxs', 'https://github.com/armaaxs')),
+        portrait('Avyukt Chamria', 'avyukt-coord',
+                 profile_links('https://www.linkedin.com/in/avyukt-chamria-094689311/', 'https://github.com/Cymiee')),
+        portrait('Het Patel', 'het-coord',
+                 profile_links('https://www.linkedin.com/in/het-patel-1bb76a266/', 'https://github.com/Hetpatel01021111')),
+    ],
     'Technical Program Chair': [],
-    'Technical Coordination Team': [f'<li>{member}</li>' for member in ('Armaan Mhate', 'Het Patel', 'Avyukt Chamria')],
 }
 
 
@@ -236,7 +264,7 @@ page('registrationfees', 'Registration', f'{conference_dates} · Dubai, UAE<br>F
 <th colspan="2" scope="colgroup">Non-members</th></tr>
 <tr>{fee_columns * 2}</tr></thead>
 <tbody>{''.join(fee_rows)}</tbody></table>
-<p>Early and regular registration deadlines will appear under <a href="/#dates">important dates</a>.</p></section>
+<p>Early bird registration closes <strong>{deadlines['Early bird registration']}</strong>. The registration deadline is <strong>{deadlines['Registration deadline']}</strong>.</p></section>
 <section class="band"><div class="wrap split"><h2>Registration requirements</h2><div>
 <p>Every accepted paper must be registered and presented. At least one author must register and attend the conference. Papers that are not presented will be excluded from publication.</p>
 <p>Authors must also sign the copyright transfer form.</p></div></div></section>
